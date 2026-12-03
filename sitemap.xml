@@ -1,32 +1,32 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://yourdomain.in/index.html</loc>
+    <loc>https://licagentwebsite.onrender.com/index.html</loc>
     <priority>1.0</priority>
     <changefreq>weekly</changefreq>
   </url>
   <url>
-    <loc>https://yourdomain.in/plans.html</loc>
+    <loc>https://licagentwebsite.onrender.com/plans.html</loc>
     <priority>0.9</priority>
     <changefreq>weekly</changefreq>
   </url>
   <url>
-    <loc>https://yourdomain.in/calculators.html</loc>
+    <loc>https://licagentwebsite.onrender.com/calculators.html</loc>
     <priority>0.9</priority>
     <changefreq>monthly</changefreq>
   </url>
   <url>
-    <loc>https://yourdomain.in/claims.html</loc>
+    <loc>https://licagentwebsite.onrender.com/claims.html</loc>
     <priority>0.8</priority>
     <changefreq>monthly</changefreq>
   </url>
   <url>
-    <loc>https://yourdomain.in/about.html</loc>
+    <loc>https://licagentwebsite.onrender.com/about.html</loc>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
   </url>
   <url>
-    <loc>https://yourdomain.in/contact.html</loc>
+    <loc>https://licagentwebsite.onrender.com/contact.html</loc>
     <priority>0.8</priority>
     <changefreq>monthly</changefreq>
   </url>
