@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://licagentwebsite.onrender.com/sitemap.xml

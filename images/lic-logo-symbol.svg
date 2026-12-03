@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
+  <defs>
+    <linearGradient id="licGoldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffd54f"/>
+      <stop offset="100%" stop-color="#ffb300"/>
+    </linearGradient>
+    <linearGradient id="licBlueGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d3b66"/>
+      <stop offset="100%" stop-color="#051f38"/>
+    </linearGradient>
+  </defs>
+  <rect width="100" height="100" rx="16" fill="url(#licBlueGrad)"/>
+  <circle cx="50" cy="50" r="42" fill="none" stroke="url(#licGoldGrad)" stroke-width="2.5" stroke-dasharray="3 2"/>
+  <!-- Central Flame (Diya / Jyoti) -->
+  <path d="M50 20 C55 30 62 38 62 48 C62 57 56 63 50 63 C44 63 38 57 38 48 C38 38 45 30 50 20 Z" fill="url(#licGoldGrad)"/>
+  <path d="M50 32 C52 38 56 42 56 48 C56 52 53 56 50 56 C47 56 44 52 44 48 C44 42 48 38 50 32 Z" fill="#ffffff" opacity="0.9"/>
+  <!-- Protecting Caring Hands -->
+  <path d="M22 62 C26 55 34 56 40 60 C42 61 45 64 45 67 C41 68 32 67 25 73 C22 76 18 73 22 62 Z" fill="url(#licGoldGrad)"/>
+  <path d="M78 62 C74 55 66 56 60 60 C58 61 55 64 55 67 C59 68 68 67 75 73 C78 76 82 73 78 62 Z" fill="url(#licGoldGrad)"/>
+  <!-- Base Base Bowl -->
+  <path d="M35 70 C42 76 58 76 65 70 C63 78 37 78 35 70 Z" fill="url(#licGoldGrad)"/>
+  <text x="50" y="88" font-family="'Noto Sans Devanagari', Arial" font-size="7" font-weight="700" fill="#ffffff" text-anchor="middle" letter-spacing="0.5">योगक्षेमं वहाम्यहम्</text>
+</svg>

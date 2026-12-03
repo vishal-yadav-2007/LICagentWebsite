@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" width="400" height="220">
+  <defs>
+    <linearGradient id="bg7" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fef2f2"/>
+      <stop offset="100%" stop-color="#fecaca"/>
+    </linearGradient>
+    <linearGradient id="red7" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ef4444"/>
+      <stop offset="100%" stop-color="#b91c1c"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="220" rx="16" fill="url(#bg7)"/>
+  <!-- Large Shield -->
+  <path d="M200 20 L290 55 L290 130 Q290 180 200 200 Q110 180 110 130 L110 55 Z" fill="#0d3b66" opacity="0.08"/>
+  <path d="M200 30 L280 60 L280 128 Q280 172 200 190 Q120 172 120 128 L120 60 Z" fill="#0d3b66" opacity="0.12"/>
+  <path d="M200 40 L268 65 L268 125 Q268 163 200 180 Q132 163 132 125 L132 65 Z" fill="url(#red7)" opacity="0.15"/>
+  <!-- Lock / Secure symbol in center -->
+  <rect x="180" y="95" width="40" height="35" rx="6" fill="#0d3b66" opacity="0.7"/>
+  <path d="M188 95 L188 80 Q188 65 200 65 Q212 65 212 80 L212 95" fill="none" stroke="#0d3b66" stroke-width="4" stroke-linecap="round" opacity="0.7"/>
+  <circle cx="200" cy="110" r="5" fill="#ffffff" opacity="0.9"/>
+  <rect x="198" y="113" width="4" height="8" rx="1" fill="#ffffff" opacity="0.9"/>
+  <!-- Family under shield -->
+  <circle cx="165" cy="150" r="8" fill="#0d3b66" opacity="0.25"/>
+  <rect x="159" y="159" width="12" height="18" rx="5" fill="#0d3b66" opacity="0.25"/>
+  <circle cx="185" cy="152" r="7" fill="#0d3b66" opacity="0.2"/>
+  <rect x="180" y="160" width="10" height="15" rx="4" fill="#0d3b66" opacity="0.2"/>
+  <circle cx="220" cy="152" r="7" fill="#0d3b66" opacity="0.2"/>
+  <rect x="215" y="160" width="10" height="15" rx="4" fill="#0d3b66" opacity="0.2"/>
+  <circle cx="240" cy="150" r="8" fill="#0d3b66" opacity="0.25"/>
+  <rect x="234" y="159" width="12" height="18" rx="5" fill="#0d3b66" opacity="0.25"/>
+  <!-- Cost badge (low premium) -->
+  <rect x="60" y="60" width="50" height="50" rx="25" fill="url(#red7)" opacity="0.8"/>
+  <text x="85" y="82" font-family="Arial" font-size="10" font-weight="bold" fill="#ffffff" text-anchor="middle">कम</text>
+  <text x="85" y="95" font-family="Arial" font-size="8" fill="#fecaca" text-anchor="middle">प्रीमियम</text>
+  <!-- Big Cover Badge -->
+  <rect x="295" y="60" width="60" height="50" rx="25" fill="#0d3b66" opacity="0.8"/>
+  <text x="325" y="82" font-family="Arial" font-size="10" font-weight="bold" fill="#ffb300" text-anchor="middle">₹1 Cr+</text>
+  <text x="325" y="95" font-family="Arial" font-size="8" fill="#e2e8f0" text-anchor="middle">कवर</text>
+  <!-- Arrow connecting low to high -->
+  <path d="M112 85 L293 85" fill="none" stroke="#0d3b66" stroke-width="1.5" stroke-dasharray="5 3" opacity="0.2"/>
+</svg>
