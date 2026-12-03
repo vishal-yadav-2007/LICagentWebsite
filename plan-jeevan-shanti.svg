@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" width="400" height="220">
+  <defs>
+    <linearGradient id="bg6" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fff7ed"/>
+      <stop offset="100%" stop-color="#fed7aa"/>
+    </linearGradient>
+    <linearGradient id="org6" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f97316"/>
+      <stop offset="100%" stop-color="#c2410c"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="220" rx="16" fill="url(#bg6)"/>
+  <!-- Rocking Chair -->
+  <path d="M80 190 Q140 170 200 190" fill="none" stroke="#92400e" stroke-width="4" stroke-linecap="round" opacity="0.4"/>
+  <rect x="110" y="120" width="8" height="68" rx="2" fill="#92400e" opacity="0.4"/>
+  <rect x="162" y="130" width="8" height="58" rx="2" fill="#92400e" opacity="0.4"/>
+  <rect x="105" y="145" width="70" height="6" rx="2" fill="#92400e" opacity="0.35"/>
+  <path d="M108 120 Q140 105 170 120" fill="none" stroke="#92400e" stroke-width="4" stroke-linecap="round" opacity="0.35"/>
+  <!-- Senior person in chair -->
+  <circle cx="140" cy="110" r="13" fill="#0d3b66" opacity="0.4"/>
+  <!-- Pension flowing coins -->
+  <circle cx="260" cy="70" r="14" fill="url(#org6)" opacity="0.75"/>
+  <text x="260" y="75" font-family="Arial" font-size="12" font-weight="bold" fill="#ffffff" text-anchor="middle">₹</text>
+  <circle cx="300" cy="95" r="12" fill="url(#org6)" opacity="0.6"/>
+  <text x="300" y="99.5" font-family="Arial" font-size="10" font-weight="bold" fill="#ffffff" text-anchor="middle">₹</text>
+  <circle cx="335" cy="120" r="11" fill="url(#org6)" opacity="0.5"/>
+  <text x="335" y="124" font-family="Arial" font-size="9" font-weight="bold" fill="#ffffff" text-anchor="middle">₹</text>
+  <!-- Flow arrows -->
+  <path d="M270 80 L290 90" fill="none" stroke="url(#org6)" stroke-width="2" stroke-linecap="round" opacity="0.5"/>
+  <path d="M308 103 L326 113" fill="none" stroke="url(#org6)" stroke-width="2" stroke-linecap="round" opacity="0.4"/>
+  <!-- Single Premium Badge -->
+  <rect x="250" y="150" width="120" height="38" rx="12" fill="#0d3b66" opacity="0.8"/>
+  <text x="310" y="166" font-family="'Noto Sans Devanagari', Arial" font-size="10" font-weight="bold" fill="#ffb300" text-anchor="middle">सिंगल प्रीमियम</text>
+  <text x="310" y="180" font-family="'Noto Sans Devanagari', Arial" font-size="9" fill="#e2e8f0" text-anchor="middle">आजीवन निश्चित पेंशन</text>
+  <!-- Sparkles -->
+  <circle cx="230" cy="45" r="3" fill="#ffb300" opacity="0.7"/>
+  <circle cx="350" cy="60" r="2" fill="#ffb300" opacity="0.5"/>
+</svg>

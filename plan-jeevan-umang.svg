@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" width="400" height="220">
+  <defs>
+    <linearGradient id="bg3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fef9c3"/>
+      <stop offset="100%" stop-color="#fef08a"/>
+    </linearGradient>
+    <linearGradient id="gold3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#d97706"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="220" rx="16" fill="url(#bg3)"/>
+  <!-- Retired couple on bench -->
+  <!-- Person 1 -->
+  <circle cx="120" cy="100" r="16" fill="#0d3b66" opacity="0.7"/>
+  <rect x="106" y="118" width="28" height="40" rx="10" fill="#0d3b66" opacity="0.6"/>
+  <!-- Person 2 -->
+  <circle cx="165" cy="100" r="14" fill="#0d3b66" opacity="0.55"/>
+  <rect x="153" y="116" width="24" height="38" rx="9" fill="#0d3b66" opacity="0.5"/>
+  <!-- Bench -->
+  <rect x="90" y="158" width="110" height="8" rx="3" fill="#92400e" opacity="0.6"/>
+  <rect x="100" y="166" width="8" height="22" rx="2" fill="#92400e" opacity="0.5"/>
+  <rect x="182" y="166" width="8" height="22" rx="2" fill="#92400e" opacity="0.5"/>
+  <!-- Sun / Sunrise -->
+  <circle cx="310" cy="100" r="45" fill="url(#gold3)" opacity="0.3"/>
+  <circle cx="310" cy="100" r="30" fill="url(#gold3)" opacity="0.5"/>
+  <circle cx="310" cy="100" r="18" fill="url(#gold3)" opacity="0.85"/>
+  <!-- Sun rays -->
+  <line x1="310" y1="50" x2="310" y2="38" stroke="#f59e0b" stroke-width="2.5" stroke-linecap="round" opacity="0.6"/>
+  <line x1="345" y1="65" x2="355" y2="55" stroke="#f59e0b" stroke-width="2.5" stroke-linecap="round" opacity="0.6"/>
+  <line x1="360" y1="100" x2="372" y2="100" stroke="#f59e0b" stroke-width="2.5" stroke-linecap="round" opacity="0.6"/>
+  <line x1="345" y1="135" x2="355" y2="145" stroke="#f59e0b" stroke-width="2.5" stroke-linecap="round" opacity="0.6"/>
+  <line x1="275" y1="65" x2="265" y2="55" stroke="#f59e0b" stroke-width="2.5" stroke-linecap="round" opacity="0.6"/>
+  <line x1="260" y1="100" x2="248" y2="100" stroke="#f59e0b" stroke-width="2.5" stroke-linecap="round" opacity="0.6"/>
+  <!-- 8% Badge -->
+  <circle cx="310" cy="100" r="16" fill="#ffffff" opacity="0.95"/>
+  <text x="310" y="105" font-family="Arial" font-size="12" font-weight="bold" fill="#d97706" text-anchor="middle">8%</text>
+  <!-- Monthly payment arrows (income flowing) -->
+  <rect x="80" y="195" width="240" height="4" rx="2" fill="#0d3b66" opacity="0.15"/>
+  <text x="200" y="208" font-family="'Noto Sans Devanagari', Arial" font-size="10" fill="#78350f" text-anchor="middle" opacity="0.6">आजीवन गारंटीड पेंशन</text>
+  <!-- Coin drops -->
+  <circle cx="260" cy="145" r="8" fill="url(#gold3)" opacity="0.7"/>
+  <text x="260" y="149" font-family="Arial" font-size="8" font-weight="bold" fill="#ffffff" text-anchor="middle">₹</text>
+  <circle cx="285" cy="160" r="7" fill="url(#gold3)" opacity="0.5"/>
+  <text x="285" y="163.5" font-family="Arial" font-size="7" font-weight="bold" fill="#ffffff" text-anchor="middle">₹</text>
+</svg>
